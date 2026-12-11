@@ -1,0 +1,135 @@
+{
+ "headline": "Телевизор",
+ "menu": [
+  {
+   "icon": "live-tv",
+   "label": "новости (112)",
+   "data": "https://zxcmd-qq.github.io/msx/g0_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "кино 1 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g1_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "кино 2 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g1_1.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "кино 3 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g1_2.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "кино 4 (59)",
+   "data": "https://zxcmd-qq.github.io/msx/g1_3.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "музыка (121)",
+   "data": "https://zxcmd-qq.github.io/msx/g2_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "познавательные (117)",
+   "data": "https://zxcmd-qq.github.io/msx/g3_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "детские (120)",
+   "data": "https://zxcmd-qq.github.io/msx/g4_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "развлекательные (62)",
+   "data": "https://zxcmd-qq.github.io/msx/g5_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "спорт 1 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g6_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "спорт 2 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g6_1.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "спорт 3 (139)",
+   "data": "https://zxcmd-qq.github.io/msx/g6_2.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "другие 1 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g7_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "другие 2 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g7_1.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "другие 3 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g7_2.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "другие 4 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g7_3.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "другие 5 (72)",
+   "data": "https://zxcmd-qq.github.io/msx/g7_4.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "HD 1 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g8_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "HD 2 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g8_1.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "HD 3 (109)",
+   "data": "https://zxcmd-qq.github.io/msx/g8_2.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "українські (143)",
+   "data": "https://zxcmd-qq.github.io/msx/g9_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "ქართული (44)",
+   "data": "https://zxcmd-qq.github.io/msx/g10_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "HD Orig 1 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g11_0.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "HD Orig 2 (150)",
+   "data": "https://zxcmd-qq.github.io/msx/g11_1.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "HD Orig 3 (18)",
+   "data": "https://zxcmd-qq.github.io/msx/g11_2.json"
+  },
+  {
+   "icon": "live-tv",
+   "label": "4K (59)",
+   "data": "https://zxcmd-qq.github.io/msx/g12_0.json"
+  }
+ ]
+}

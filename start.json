@@ -1,0 +1,8 @@
+{
+ "name": "Tim TV",
+ "version": "1.0.0",
+ "parameter": "menu:https://zxcmd-qq.github.io/msx/menu.json",
+ "launcher": {
+  "icon": "live-tv"
+ }
+}
